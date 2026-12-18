@@ -1,0 +1,15 @@
+# CrisisNet - Python Dependencies
+# Install via: pip install -r requirements.txt
+
+# Core Django Framework (compatible with Django 5.x and 6.1.x migrations)
+Django>=5.0,<7.0
+
+# Real-Time WebSockets & Async Server
+channels>=4.0
+daphne>=4.0
+
+# Environment Variable & Configuration Management
+python-decouple>=3.8
+
+# PostgreSQL Database Adapter (required when USE_POSTGRES=True)
+psycopg2-binary>=2.9
